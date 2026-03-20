@@ -1,0 +1,7 @@
+1771608578326	Rename type 'HibernateSetupApplication'
+1771608581494	Rename type 'HibernateSetupApplicationTests'
+1771609742615	Rename package 'com.hn.HibernateSetup'
+1771610252775	Delete element
+1771610258351	Delete element
+1771610838906	Move file
+1771611447494	Move 'hibernate.cfg.xml' to 'HibernateSetup'
